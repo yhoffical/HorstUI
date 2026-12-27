@@ -1,7 +1,4 @@
 # HorstUI
-<p align="center"><img src="assets/banner.png" alt="HorstUI"></p>
-
-HorstUI
 
 A Roblox UI library with animations gradients 3D cubes and a built-in key system.
 
