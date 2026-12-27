@@ -1,6 +1,6 @@
 # HorstUI
 
-A Roblox UI library with animations gradients 3D cubes and a built-in key system.
+A UI library with animations gradients 3D cubes and a built-in key system.
 
 Documentation: https://yhoffical.github.io/HorstUI/
 
